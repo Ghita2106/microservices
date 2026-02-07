@@ -1,0 +1,14 @@
+﻿# Python
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+env/
+.venv/
+
+# Fichiers système / éditeur
+.vscode/
+.DS_Store
+
+# Bases de données (optionnel)
+*.db
