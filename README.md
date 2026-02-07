@@ -42,7 +42,12 @@ Produits:
 
 Login :
 
-(Invoke-WebRequest -Uri "http://127.0.0.1:5000/api/produits" -UseBasicParsing).Content
+(Invoke-WebRequest -Uri "http://127.0.0.1:5000/api/login" `
+  -Method POST `
+  -Headers @{"Content-Type"="application/json"} `
+  -Body '{"username":"ghita","password":"1234"}' `
+  -UseBasicParsing).Content
+
 
 Créer une commande (JWT):
 
@@ -63,3 +68,12 @@ Auteur
 
 Ghita Benlamin 
 Classe 3TD
+
+Ports : 
+Gateway : 5000
+
+Auth : 5001
+
+Produits : 5002
+
+Commandes : 5003
